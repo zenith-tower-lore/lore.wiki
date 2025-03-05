@@ -4,7 +4,7 @@ Here's what we figured out so far (MARCH 3RD, 2025):
 
 # 0\.  Introduction & Explanation
 
-## ![windup](assets/windup.gif) !!!***READ THIS FIRST***!!! ![windup](assets/windup.gif) 
+## ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windup.gif) !!!***READ THIS FIRST***!!! ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windup.gif) 
 
 ## ALL OF THE STUFF BELOW IS NOT DIRECTLY CONFIRMED (UNLESS OTHERWISE STATED) BY ANY OF THE TETR.IO TEAM MEMBERS (**INCLUDING GARBO**) -fily :droidangel:
 
