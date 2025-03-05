@@ -17,7 +17,7 @@ This document serves as a "starting point" for people who just find out about th
 # 1. What We Know So Far
 
 - Garbo ([Link](https://tetra.channel/u/garbo)) is the lore-master, and handles everything lore-related.  
-- (!!) **There are 2 confirmed characters in the "TETR.IO Cinematic Universe" (Trademark pending\!), "[[Snowcrates]]" and "[[Mathis]]" (press on the names to go to their respective files\!\! (unless you printed this document out, why?)). Right now (March 3rd, 2025), we do not know anything more than a few lines and hints from garbo about these characters, but we *do* know that they play a significant role in the universe.**  
+- (!!) **There are 2 confirmed characters in the "TETR.IO Cinematic Universe" (Trademark pending\!), "[[Snowcrates]]" and "[[Mathis]]". Right now, we know very little about the characters, but we *do* know for sure, that they play a significant role in the universe.**  
 - (!!) **"[[The Wheel of Fortune]] plays a very significant role in the "past"(???), most likely before the Zenith Tower was even built.**
 
 # 2. (TODO: finish this lol)
