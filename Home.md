@@ -1,1 +1,1 @@
-Welcome to the lore wiki!
+You are in the wrong place! head over to [[!!READ ME!!]] for the lore.
