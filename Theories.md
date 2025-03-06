@@ -1,0 +1,2 @@
+# Please only edit this page, but do not remove this warning.
+# This page is meant for community theories/schizo talks, but because github is stupid I can't make it so that people can only edit one page.
