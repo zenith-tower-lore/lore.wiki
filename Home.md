@@ -1,1 +1,1 @@
-Welcome to the lore wiki!
+# (I can't delete this page because idfk, go to [[!!READ ME!!]].)
