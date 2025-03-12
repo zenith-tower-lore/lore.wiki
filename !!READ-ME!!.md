@@ -1,6 +1,5 @@
 ## DEAR PEOPLE FROM THE FUTURE:
-
-Here's what we figured out so far (MARCH 11TH, 2025):
+Here's what we figured out so far:
 
 # 0\.  Introduction & Explanation
 
