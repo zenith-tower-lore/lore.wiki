@@ -3,7 +3,7 @@ Here's what we figured out so far:
 
 # 0\.  Introduction & Explanation
 
-## ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windup.gif) !!!***READ THIS FIRST***!!! ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windup.gif) 
+## ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfade.gif) !!!***READ THIS FIRST***!!! ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfade.gif) 
 
 ## ALL OF THE STUFF BELOW IS NOT DIRECTLY CONFIRMED (UNLESS OTHERWISE STATED) BY ANY OF THE TETR.IO TEAM MEMBERS (**INCLUDING GARBO**) -fily :droidangel:
 
