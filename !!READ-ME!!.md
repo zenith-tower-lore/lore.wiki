@@ -1,9 +1,9 @@
 ## DEAR PEOPLE FROM THE FUTURE:
 Here's what we figured out so far:
 
-# 0\.  Introduction & Explanation
+# 0.  Introduction & Explanation
 
-## ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfade.gif) !!!***READ THIS FIRST***!!! ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfade.gif) 
+## ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfadeS.gif) !!!***READ THIS FIRST***!!! ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfadeS.gif) 
 
 ## ALL OF THE STUFF BELOW IS NOT DIRECTLY CONFIRMED (UNLESS OTHERWISE STATED) BY ANY OF THE TETR.IO TEAM MEMBERS (**INCLUDING GARBO**) -fily :droidangel:
 
@@ -19,4 +19,5 @@ This document serves as a "starting point" for people who just find out about th
 - (!!) **There are 2 confirmed characters in the "TETR.IO Cinematic Universe" (Trademark pending\!), "[[Snowcrates]]" and "[[Mathis]]". Right now, we know very little about the characters, but we *do* know for sure, that they play a significant role in the universe.**  
 - (!!) **"[[The Wheel of Fortune]] plays a very significant role in the "past"(???), most likely before the Zenith Tower was even built.**
 
-# 2. (TODO: finish this lol)
+# 2. Notable Pages:
+// finish this
