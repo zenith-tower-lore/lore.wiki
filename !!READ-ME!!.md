@@ -5,7 +5,7 @@ Here's what we figured out so far:
 
 ## ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfadeS.gif) !!!***READ THIS FIRST***!!! ![windup](https://github.com/zenith-tower-lore/lore/blob/main/assets/windupfadeS.gif) 
 
-## THIS WIKI IS <u>VERY MUCH INCOMPLETE</u>. PLEASE HELP EXPANDING IT! (don't vandalize or otherwise put misinformation on the pages, or I will be very sad. - fily)
+## THIS WIKI IS <u>VERY MUCH INCOMPLETE</u>. PLEASE HELP EXPANDING IT! (don't vandalize or otherwise put misinformation on the pages, or I will be very sad. -fily)
 ## ALL OF THE STUFF BELOW IS NOT DIRECTLY CONFIRMED (UNLESS OTHERWISE STATED) BY ANY OF THE TETR.IO TEAM MEMBERS (**INCLUDING GARBO**) -fily :droidangel:
 
 This document serves as a "starting point" for people who just find out about the lore, and people who need an overview.
