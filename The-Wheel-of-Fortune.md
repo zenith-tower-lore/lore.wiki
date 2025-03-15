@@ -1,1 +1,1 @@
-The Wheel of Fortune (also referred to as 9fc), is a church-esque building found right at the top of Floor 9 - “Corruption” (link?)
+The Wheel of Fortune (also referred to as 9fc, due to the link being "[https://tetr.io/res/bg/zenith/**9fc**.jpg](https://tetr.io/res/bg/zenith/9fc.jpg)" when "Simply Quick Play backgrounds" is enabled), is a church-esque building found right at the top of Floor 9 - “Corruption”. It depicts the same image as the gravestone at the top of floor 5 - The Museum, as well as the back of the cards.
