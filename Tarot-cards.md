@@ -1,6 +1,6 @@
 ## Tarot cards represent special modifiers in Quick Play 2. Each card has its own "tetri-fied" version. Each tarot card can be unlocked by getting to a specific floor (except for duo, which can be unlocked with supporter.), and until β1.5.0, it was possible to unlock cards while climbing in duo.
 ---
-# Below are the tarot cards (F2 to F9 + duo):
+# The tarot cards (F2 to F9 + duo):
 ### Note: Floor 1 does not unlock any mods, and neither does Floor 10.
 <details>
 <summary>Floor 2 - The Hotel (No Hold)</summary>
